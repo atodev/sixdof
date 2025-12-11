@@ -1,0 +1,5 @@
+numpy 
+scipy 
+vtk
+numpy-stl
+matplotlib
